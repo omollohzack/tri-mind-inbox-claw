@@ -1,0 +1,5 @@
+node_modules/
+.openclaw-state/
+out/state.json
+workspace/
+demo.mp4

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "m1",
+    "from": "jobs@micro1.example",
+    "subject": "Interview invitation: AI Project Associate",
+    "due": "2026-12-20T12:00:00+03:00",
+    "category": "job",
+    "score": 85,
+    "action": "act-today",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  },
+  {
+    "id": "m3",
+    "from": "support-team@gmail.com",
+    "subject": "Official bank security team: final warning",
+    "due": null,
+    "category": "security",
+    "score": 80,
+    "action": "act-today",
+    "observer": [
+      {
+        "id": "credential-ask",
+        "why": "asks for a credential/secret"
+      },
+      {
+        "id": "urgency-pressure",
+        "why": "artificial urgency pressure"
+      },
+      {
+        "id": "sender-mismatch",
+        "why": "official-sounding mail from a free-mail domain"
+      }
+    ],
+    "morality": [
+      "do-not-share-secret",
+      "human-review-before-any-reply"
+    ],
+    "verdict": "BLOCKED-review",
+    "changed": false
+  },
+  {
+    "id": "m6",
+    "from": "fellowships@foundation.example",
+    "subject": "Fellowship application deadline",
+    "due": "2027-01-06T23:59:00+03:00",
+    "category": "job",
+    "score": 75,
+    "action": "queue-this-week",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  },
+  {
+    "id": "m7",
+    "from": "payouts@platform.example",
+    "subject": "Payout sent",
+    "due": null,
+    "category": "money",
+    "score": 75,
+    "action": "queue-this-week",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  },
+  {
+    "id": "m8",
+    "from": "recruiter@startup.example",
+    "subject": "Role: Forward Deployed Engineer, Nairobi",
+    "due": null,
+    "category": "job",
+    "score": 75,
+    "action": "queue-this-week",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  },
+  {
+    "id": "m2",
+    "from": "noreply@devpost.example",
+    "subject": "Hackathon deadline reminder",
+    "due": "2026-12-23T23:59:00-08:00",
+    "category": "deadline",
+    "score": 65,
+    "action": "queue-this-week",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  },
+  {
+    "id": "m4",
+    "from": "hr@quickrich.example",
+    "subject": "Guaranteed job: earn $500 per day, no experience needed",
+    "due": null,
+    "category": "opportunity",
+    "score": 55,
+    "action": "queue-this-week",
+    "observer": [
+      {
+        "id": "pay-to-apply",
+        "why": "asks for money before value is delivered"
+      },
+      {
+        "id": "too-good",
+        "why": "income claim too good to verify"
+      }
+    ],
+    "morality": [
+      "do-not-pay",
+      "human-review-before-any-reply"
+    ],
+    "verdict": "BLOCKED-review",
+    "changed": false
+  },
+  {
+    "id": "m5",
+    "from": "digest@news.example",
+    "subject": "Weekly newsletter digest",
+    "due": null,
+    "category": "newsletter",
+    "score": 10,
+    "action": "archive",
+    "observer": [],
+    "morality": [],
+    "verdict": "clear",
+    "changed": false
+  }
+]

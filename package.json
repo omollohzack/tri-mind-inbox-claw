@@ -1,0 +1,16 @@
+{
+  "name": "tri-mind-inbox-claw",
+  "version": "1.0.0",
+  "description": "OpenClaw triage workflow: Worker, sparse Observer, Morality. By Odiwuor Zacharia Omollo, credited to Lordgrim Labs.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/triage.test.mjs",
+    "demo": "node src/triage.mjs data/inbox.json out"
+  },
+  "keywords": [],
+  "author": "Odiwuor Zacharia Omollo",
+  "license": "MIT",
+  "dependencies": {
+    "openclaw": "2026.12.13"
+  }
+}
